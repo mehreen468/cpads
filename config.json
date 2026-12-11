@@ -1,0 +1,19 @@
+{
+  "enabled": true,
+  "cooldownSeconds": 0,
+  "placements": [
+    { "id": "game_start",     "show": true, "adIds": [], "frequency": 1, "closeAfter": 5, "maxDuration": 0 },
+    { "id": "level_complete", "show": true, "adIds": [], "frequency": 1, "closeAfter": 5, "maxDuration": 0 },
+    { "id": "game_over",      "show": true, "adIds": [], "frequency": 1, "closeAfter": 3, "maxDuration": 0 }
+  ],
+  "ads": [
+    {
+      "id": "game2",
+      "video": "https://mehreen468.github.io/cpads/game2.mp4",
+      "localVideo": "",
+      "link": "https://www.amazon.com/gp/mas/dl/android?p=com.gi.grandpascafe",
+      "package": "",
+      "buttonText": "PLAY"
+    }
+  ]
+}
